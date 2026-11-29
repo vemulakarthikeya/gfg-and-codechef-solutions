@@ -23,7 +23,7 @@ Explanation: Each word is printed on a separate line.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-16T15:48:26.090Z  
+**Submitted:** 2026-11-29T15:15:55.475Z  
 
 ```java
 class GFG {
