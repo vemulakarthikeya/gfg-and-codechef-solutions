@@ -24,7 +24,7 @@ Output: 19
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-27T16:53:16.441Z  
+**Submitted:** 2026-11-30T15:15:22.260Z  
 
 ```java
 import java.io.*;
