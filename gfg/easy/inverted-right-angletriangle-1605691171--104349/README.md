@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given an integer **n**  **.** Write a program to print the inverted "Right angle triangle" wall **.** The length of the perpendicular and base is **n.** 
+Given an integer n, the task is to print an inverted right-angled triangle pattern using the   * character. The pattern contains n rows, with the first row containing n stars and each subsequent row containing one fewer star.
 
  **Examples:** 
 
@@ -33,25 +33,18 @@ Explanation: Length of perpendicular and base of triangle is 3.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-05T14:45:25.467Z  
+**Submitted:** 2026-12-01T13:24:25.773Z  
 
 ```java
-import java.util.Scanner;
-
-class GFG {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int n = sc.nextInt();
-
+class Solution {
+    public void rightPattern(int n) {
         // code here
-        for(int i = 1 ;i <= n ; i++){
-            for(int j = i ; j<= n ; j++){
+        for(int i = 0 ; i < n ; i++){
+            for(int j = 1 ; j <= n-i ; j++){
                 System.out.print("*");
             }
             System.out.println();
         }
-
-        sc.close();
     }
 }
 ```
