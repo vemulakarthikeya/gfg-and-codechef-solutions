@@ -4,24 +4,19 @@
 
 ## Problem
 
-Given a number  **n**, find if it is a prime number or not.
+Given a number **n**, find if it is a prime number or not.
 
-**Examples :
-**
+ **Examples :** 
 
 ```
 Input: n = 7
 Output: true
 Explanation: 7 has exactly two divisors: 1 and 7, making it a prime number.
-```
-
-```
+``` ```
 Input: n = 25
 Output: false
 Explanation: 25 has more than two divisors: 1, 5, and 25, so it is not a prime number.
-```
-
-```
+``` ```
 Input: n = 1
 Output: false
 Explanation: 1 has only one divisor (1 itself), which is not sufficient for it to be considered prime.
@@ -30,9 +25,9 @@ Explanation: 1 has only one divisor (1 itself), which is not sufficient for it t
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.31 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T14:58:24.793Z  
+**Submitted:** 2027-01-01T17:37:03.736Z  
 
 ```java
 class Solution {
